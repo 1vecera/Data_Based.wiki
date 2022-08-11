@@ -1,3 +1,3 @@
 New sidebar
 
-[Wut](First Page)
+[Wut]("First Page")
