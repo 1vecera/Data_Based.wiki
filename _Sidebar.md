@@ -1,3 +1,3 @@
 New sidebar
 
-[Wut](SDA)
+[Wut](First Page)
